@@ -1,3 +1,3 @@
-* [Hem](/)
+* [[Hem|Hem]]
 * Saker
   - Text
