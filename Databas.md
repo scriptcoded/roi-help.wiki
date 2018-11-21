@@ -4,7 +4,7 @@
 * [Kommandoreferens](#kommandoreferens)
 
 # Databas
-Plattformen använder MySQL med Sequelize som ORM. Nedan följer instruktioner för vanliga saker att göra :)
+Plattformen använder MySQL med [Sequelize](http://docs.sequelizejs.com/) som ORM. Nedan följer instruktioner för vanliga saker att göra :)
 
 ## Migrationer
 Migrationer används istället för att skapa tabeller manuellt. Genom att definiera ändringarna i en tabell istället för hela tabellens struktur, kan man gå mellan olika versioner av databasen utan att förlora data.
