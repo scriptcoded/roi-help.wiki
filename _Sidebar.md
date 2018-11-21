@@ -1,5 +1,5 @@
 * [[Hem|Home]]
 * Plattformen
-  - [[databas]]
+  - [[Databas]]
 * AC
   - [[Text]]
