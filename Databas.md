@@ -7,7 +7,7 @@
 Plattformen använder MySQL med [Sequelize](http://docs.sequelizejs.com/) som ORM. Nedan följer instruktioner för vanliga saker att göra :)
 
 ## Migrationer
-Migrationer används istället för att skapa tabeller manuellt. Genom att definiera ändringarna i en tabell istället för hela tabellens struktur, kan man gå mellan olika versioner av databasen utan att förlora data.
+[Migrationer](http://docs.sequelizejs.com/manual/tutorial/migrations.html) används istället för att skapa tabeller manuellt. Genom att definiera ändringarna i en tabell istället för hela tabellens struktur, kan man gå mellan olika versioner av databasen utan att förlora data.
 
 I grund och botten är en migration bara en fil i mappen `server/src/sequelize/migrations`, t.ex. `20180621113746-create-gdprLogs.js`. En migrationsfil börjar alltid med en tidsangivelse, följt av namnet på migrationen. Tidsangivelsen genereras av Sequelize. Formatet för namn på migrationer är följande: `{händelse}-{tabell}`, där händelsen skrivs i kebab-case och tabellen i camelCase. För att skapa en migrationsfil använder du följande kommand:
 
