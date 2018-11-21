@@ -1,4 +1,4 @@
-* [[Hem]]
+* [[Hem|Home]]
 * Plattformen
   - [[Databas]]
 * AC
