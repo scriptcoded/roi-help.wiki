@@ -1,21 +1,30 @@
 # Text
 Alla formateringar på text du vill göra fungerar på samma sätt. Den text du vill modifiera klämmer du alltid in mellan två *taggar*. Den ena taggen öppnar, den andra stänger. Det ser alltså ut såhär:
 
-	ett två tre <tagg>fyra</tagg> fem
+```html
+ett två tre <tagg>fyra</tagg> fem
+```
 I exemplet ovan formaterar vi alltså texten `fyra`. Den omgivs av en hittepåtagg med namnet `tagg`. Lägg märke till att den andra taggen också innehåller ett snedstreck. Det innebär att den "stänger" paret.
 
 Vissa taggar kan också ha så kallade attribut. Attribut används för att ändra hur en tagg beter sig eller ser ut. Attribut skrivs in i den första taggen i ett par.
 
-	ett två tre <tagg attribut="värde">fyra</tagg> fem
+```html
+ett två tre <tagg attribut="värde">fyra</tagg> fem
+```
 
 I exemplet ovan har taggen ett attribut med namnet `attribut` och värdet `värde`.
 
 ## Gör text till en länk
-	Vår hemsida hittar du här.
+
+```html
+Vår hemsida hittar du här.
+```
 
 Blir till
 
-	Vår hemsida hittar du <a href="https://roirekrytering.se">här</a>.
+```html
+Vår hemsida hittar du <a href="https://roirekrytering.se">här</a>.
+```
 
 **Resultat:**
 > Vår hemsida hittar du <a href="https://roirekrytering.se">här</a>.
@@ -38,11 +47,15 @@ Du kan ändra stilen på text med ett gäng taggar.
 
 <br>
 
-    Jag känner mig riktigt fet!
+```html
+Det här är ju riktigt fett!
+```
 
 Blir till
 
-	Jag känner mig <b>riktigt</b> fet!
+```html
+Det här är ju <b>riktigt fett</b>!
+```
 
 **Resultat:**
 > Jag känner mig <b>riktigt</b> fet!
