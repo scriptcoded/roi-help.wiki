@@ -38,12 +38,12 @@ Här ser du också ett attribut. `href` bestämmer var länken går till. I dett
 
 Du kan ändra stilen på text med ett gäng taggar.
 
-|Tagg   |Stil                   |Applicerat                    |
-|-------|-----------------------|------------------------------|
-|`b`    |Fet (Bold)             |<b>Fet (Bold)</b>             |
-|`i`    |Kursiv (Italic)        |<i>Kursiv (Italic)</i>        |
-|`s`    |Struket (Strikethrough)|<s>Struket (Strikethrough)</s>|
-|`small`|Liten text             |<small>Liten text</small>     |
+|Taggnamn|Stil                   |Applicerat                    |
+|--------|-----------------------|------------------------------|
+|`strong`|Fet (Bold)             |<b>Fet (Bold)</b>             |
+|`i`     |Kursiv (Italic)        |<i>Kursiv (Italic)</i>        |
+|`s`     |Struket (Strikethrough)|<s>Struket (Strikethrough)</s>|
+|`small` |Liten text             |<small>Liten text</small>     |
 
 <br>
 
@@ -54,8 +54,8 @@ Det här är ju riktigt fett!
 Blir till
 
 ```html
-Det här är ju <b>riktigt fett</b>!
+Det här är ju <strong>riktigt fett</strong>!
 ```
 
 **Resultat:**
-> Jag känner mig <b>riktigt</b> fet!
+> Det här är ju <strong>riktigt fett</strong>!
