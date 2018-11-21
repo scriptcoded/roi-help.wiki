@@ -1,3 +1,8 @@
+# Index
+* [Databas](#databas)
+  * [Migrationer](#migrationer)
+* [Kommandoreferens](#kommandoreferens)
+
 # Databas
 Plattformen använder MySQL med Sequelize som ORM. Nedan följer instruktioner för vanliga saker att göra :)
 
@@ -36,4 +41,94 @@ module.exports = {
     */
   }
 };
+```
+
+Som du kanske ser är filen skriven i ES5, men vi kör ju ES6, så därför får du ersätta den med följande ES6-mall istället:
+
+```js
+export default {
+  up (queryInterface, DataTypes) {
+    /*
+      Add altering commands here.
+      Return a promise to correctly handle asynchronicity.
+
+      Example:
+      return queryInterface.createTable('users', { id: Sequelize.INTEGER });
+    */
+  },
+  down (queryInterface, DataTypes) {
+    /*
+      Add reverting commands here.
+      Return a promise to correctly handle asynchronicity.
+
+      Example:
+      return queryInterface.dropTable('users');
+    */
+  }
+}
+```
+
+Nu är det bara att fylla den. Formatet är väldigt likt det som används för att skapa modeller. För vår `gdprLogs`-tabell skulle filen se ut såhär:
+
+```js
+export default {
+  up (queryInterface, DataTypes) {
+    return queryInterface.createTable('GDPRLogs', {
+      location: DataTypes.STRING,
+      error: DataTypes.STRING,
+      caller: DataTypes.STRING,
+      ip: DataTypes.STRING,
+      session: DataTypes.STRING,
+      msg: {
+        type: DataTypes.STRING,
+        required: true
+      },
+      level: {
+        type: DataTypes.INTEGER,
+        required: true
+      },
+      name: {
+        type: DataTypes.STRING,
+        required: true
+      },
+      time: {
+        type: DataTypes.DATE,
+        required: true
+      },
+      createdAt: DataTypes.DATE,
+      updatedAt: DataTypes.DATE
+    })
+  },
+  down (queryInterface, DataTypes) {
+    return queryInterface.dropTable('GDPRLogs')
+  }
+}
+```
+
+För att sedan migrera databasen körs följande kommand:
+
+```bash
+yarn sequelize db:migrate
+```
+
+## Kommandoreferens
+
+### Generera migration
+```bash
+yarn sequelize migration:generate --name create-gdprLogs
+```
+
+### Migrera databasen
+```bash
+yarn sequelize db:migrate
+```
+
+### Generera seeder
+```bash
+yarn sequelize seed:generate
+```
+
+### Seeda databasen
+```bash
+yarn sequelize db:seed:all
 ```
